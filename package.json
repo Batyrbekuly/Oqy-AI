@@ -1,9 +1,0 @@
-{
-  "name": "oquai",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {"dev":"vite --host 0.0.0.0", "build":"tsc -b && vite build", "preview":"vite preview", "server":"tsx server/index.ts"},
-  "dependencies": {"@google/generative-ai":"^0.24.1", "express":"^4.21.2", "idb":"^8.0.2", "jszip":"^3.10.1", "lucide-react":"^0.468.0", "mammoth":"^1.9.0", "pdfjs-dist":"^4.10.38", "react":"^18.3.1", "react-dom":"^18.3.1", "react-markdown":"^9.0.1", "recharts":"^2.15.0", "zustand":"^5.0.3"},
-  "devDependencies": {"@types/express":"^5.0.0", "@types/node":"^22.10.5", "@types/react":"^18.3.18", "@types/react-dom":"^18.3.5", "@vercel/node":"^3.2.28", "@vitejs/plugin-react":"^4.3.4", "autoprefixer":"^10.4.20", "dotenv":"^16.4.7", "tailwindcss":"^3.4.17", "tsx":"^4.19.2", "typescript":"~5.7.2", "vite":"^6.0.7"}
-}
